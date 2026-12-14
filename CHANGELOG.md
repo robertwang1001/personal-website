@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.3.3](https://github.com/robertwang1001/personal-website/compare/v2.3.2...v2.3.3) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([#117](https://github.com/robertwang1001/personal-website/issues/117)) ([6132136](https://github.com/robertwang1001/personal-website/commit/6132136f304765f3754c7b5ac534d18c7447e703))
+* **deps:** update all non-major dependencies ([#127](https://github.com/robertwang1001/personal-website/issues/127)) ([f58cade](https://github.com/robertwang1001/personal-website/commit/f58cadef1be69e2d91b34766ddb714f36192a775))
+* **deps:** update all non-major dependencies ([#128](https://github.com/robertwang1001/personal-website/issues/128)) ([1faf311](https://github.com/robertwang1001/personal-website/commit/1faf311e75bb1d4e790c714fbd8df253b7305af8))
+* **deps:** update all non-major dependencies ([#130](https://github.com/robertwang1001/personal-website/issues/130)) ([22ffc4d](https://github.com/robertwang1001/personal-website/commit/22ffc4ddb4c05e334c247951732759a71f2833f2))
+* **deps:** update all non-major dependencies ([#131](https://github.com/robertwang1001/personal-website/issues/131)) ([763e8eb](https://github.com/robertwang1001/personal-website/commit/763e8eb4b7c8513f2567754a6e3d2983353ae52e))
+
 ## [2.3.2](https://github.com/robertwang1001/personal-website/compare/v2.3.1...v2.3.2) (2026-05-25)
 
 
